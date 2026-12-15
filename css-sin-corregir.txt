@@ -1,0 +1,217 @@
+/* font-family: inconsolata, monospace; 
+font-family: 'Roboto Mono', monospace;
+*/
+
+/* Normalization */
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box; /*esto mantiene el ancho y el alto a pesar del padding y el border*/
+  font-family: "Inconsolata", monospace;
+  list-style: none; /* Esto elimina los puntos de la lista */
+  text-decoration: none; /* Esto elimina el subrayado de los enlaces */
+  color: white;
+}
+
+body {
+  background-color: black; /*Esto hace que el fondo sea negro */
+}
+
+header {
+  position: fixed; /*Esto hace que el header se mantenga fijo en la parte superior */
+  right: 0;
+  top: 0;
+  z-index: 100; /*esto hace que el header se mantenga por encima de otros elementos */
+  width: 100%;
+  display: flex; /*Esto hace que los elementos dentro del header se muestren en una fila */
+  align-items: center; /*Centra verticalmente los elementos */
+  justify-content: space-between; /*Distribuye horizontalmente los elementos con espacio entre ellos */
+  padding: 15px 3%; /*Esto agrega espacio alrededor de los elementos dentro del header */
+  background-color: transparent; /*Esto hace que el header tenga un fondo semitransparente */
+}
+
+/*Este es el sector de la navegacion*/
+
+.logo {
+  font-size: 30px;
+  font-weight: 800; /*Este es el ancho de las letras*/
+  font-family: "Inconsolata", monospace;
+}
+
+.navlist {
+  display: flex; /*esto sirve para que los elementos se muestren en una fila horizontal*/
+}
+.navlist a {
+  margin-left: 60px; /*es para separar */
+  font-size: 18px;
+  font-weight: 600;
+  border-bottom: 2px solid transparent; /*esto hace que el borde inferior sea transparente*/
+  transition: all 0.5s ease; /*esto hace que el cambio de color sea suave y animado */
+}
+
+.navlist a:hover {
+  border-bottom: 2px solid white; /*esto hace que el borde inferior sea blanco al pasar el mouse */
+  color: white; /*esto hace que el texto sea blanco al pasar el mouse */
+}
+
+#menu-icon {
+  display: none; /*esto hace que el icono no se muestre en pantallas grandes*/
+}
+
+#menu-icon {
+  color: white;
+  font-size: 35px;
+  font-family: "Inconsolata", monospace;
+  z-index: 101; /*esto hace que el icono se mantenga por encima de otros elementos*/
+  cursor: pointer; /*esto hace que el cursor cambie a una mano al pasar el mouse por encima del icono*/
+}
+
+#menu-toggle {
+  display: none; /*esto hace que el checkbox no se muestre en pantallas grandes*/
+}
+
+#menu-icon-action {
+  display: none; /*esto hace que no se pueda hacer clic */
+}
+
+.hero {
+  height: 100%; /*esto hace que el hero ocupe toda la altura de la pantalla*/
+  width: 100%; /*esto hace que el hero ocupe toda la anchura de la pantalla*/
+  min-height: 100vh; /*esto hace que el hero ocupe toda la altura de la pantalla*/
+  background: linear-gradient(245.59deg, #31494e 0%, #385e70 25%, #131313 75%);
+  display: grid; /*esto hace que los elementos dentro del hero se muestren en una cuadrícula*/
+  grid-template-columns: 1fr 1fr; /*esto hace que la cuadrícula tenga dos columnas de igual tamaño*/
+  align-items: center; /*esto hace que los elementos dentro del hero se centren verticalmente*/
+  gap: 3rem; /*esto hace que haya un espacio entre los elementos de 2rem dentro del hero*/
+}
+
+section {
+  padding: 0 8%; /*esto hace que haya un espacio de 3% a los lados del contenido dentro del hero*/
+}
+
+.hero-text h3 {
+  font-family:
+    "Inconsolata", monospace; /*esto hace que la fuente sea Inconsolata*/
+  font-size: 17px; /*esto hace que el tamaño de la letra sea de 14px*/
+  font-weight: 500; /*esto hace que el grosor de la letra sea de 600*/
+  margin-bottom: 30px; /*esto hace que haya un espacio de 10px debajo del texto*/
+}
+
+.hero-text h1 {
+  font-family:
+    "Inconsolata", monospace; /*esto hace que la fuente sea Inconsolata*/
+  font-size: 60px; /*esto hace que el tamaño de la letra sea de 50px*/
+  line-height: 1; /*esto hace que el interlineado sea de 1*/
+  margin: 0 0 30px; /*esto hace que haya un espacio de 20px debajo del texto*/
+}
+
+.hero-text p {
+  font-family:
+    "Inconsolata", monospace; /*esto hace que la fuente sea Inconsolata*/
+  font-size: 18px; /*esto hace que el tamaño de la letra sea de 14px*/
+  line-height: 1.9; /*esto hace que el interlineado sea de 1.9*/
+  margin-bottom: 30px; /*esto hace que haya un espacio de 10px debajo del texto*/
+}
+.hero-img img {
+  width: 480px; /*esto hace que la imagen ocupe toda la anchura del contenedor*/
+  margin: 10% 0 0 20%; /*esto hace que la imagen se centre horizontalmente*/
+  height: auto; /*esto hace que la imagen ocupe toda la altura del contenedor*/
+  transition: all 0.5s linear; /*esto hace que el cambio de tamaño sea suave y animado*/
+}
+
+.hero-img img:hover {
+  width: 550px; /*esto hace que la imagen aumente de tamaño al pasar el mouse por encima*/
+  opacity: 0.7; /*esto hace que la imagen se vuelva más clara al pasar el mouse por encima*/
+}
+
+.hero-text a {
+  font-family:
+    "Inconsolata", monospace; /*esto hace que la fuente sea Inconsolata*/
+  display: inline-block; /*esto hace que el enlace se muestre como un bloque en línea*/
+  background-color: #4d4d4d; /*esto hace que el fondo del enlace sea azul*/
+  border: 1px solid transparent; /*esto hace que el borde del enlace sea azul*/
+  padding: 10px 30px; /*esto hace que haya un espacio de 10px arriba y abajo y 30px a los lados del enlace*/
+  line-height: 1.4; /*esto hace que el interlineado sea de 1*/
+  font-size: 14px; /*esto hace que el tamaño de la letra sea de 14px*/
+  font-weight: 500; /*esto hace que el grosor de la letra sea de 500*/
+  border-radius: 30px; /*esto hace que el borde del enlace sea redondeado*/
+  text-transform: uppercase; /*esto hace que el texto del enlace esté en mayúsculas*/
+  transition: all 0.5s ease; /*esto hace que el cambio de color sea suave y animado*/
+}
+
+.hero-text a:hover {
+  background-color: transparent; /*esto hace que el fondo del enlace sea transparente al pasar el mouse por encima*/
+  border: 1px solid white; /*esto hace que el borde del enlace sea blanco al pasar el mouse por encima*/
+  transform: translateX(
+    8px
+  ); /*esto hace que el texto del enlace sea blanco al pasar el mouse por encima*/
+}
+
+.hero-text .portafolio {
+  margin-left: 20px; /*esto hace que haya un espacio de 20px a la izquierda del enlace*/
+}
+
+.icons {
+  position: absolute;
+  top: 50vh;
+  padding: 3%;
+  transform: translateY(-50%);
+}
+
+.icons i {
+  display: block;
+  margin: 26px 0;
+  font-size: 30px;
+  transition: all 0.5s ease;
+}
+.icons i:hover {
+  transform: translateY(-5px);
+  color: #4d4d4d;
+}
+
+.scroll-down {
+  position: absolute;
+  bottom: 6%;
+  right: 3%;
+}
+
+.scroll-down i {
+  display: block;
+  padding: 12px;
+  font-size: 30px;
+  background-color: #21383d;
+  border-radius: 30px;
+  transition: all 0.5s ease;
+}
+
+.scroll-down i:hover {
+  transform: translateY(-5px);
+}
+
+@media (max-width: 992px) {
+  section {
+    padding: 0 3%;
+    transition: 0.2s;
+  }
+  .icons {
+    display: none;
+  }
+
+  .hero-text {
+    padding-top: 0%;
+  }
+
+  .hero-img img {
+    text-align: center;
+  }
+
+  .hero-img img {
+    width: 80%;
+    margin: 10% 0 0 10%;
+  }
+
+  .hero-text p {
+    font-size: 70%;
+  }
+}

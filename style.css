@@ -335,13 +335,16 @@ section {
     transform: none; /* en pantallas táctiles el desplazamiento molesta */
   }
 
-  /* Redes sociales en fila, abajo a la izquierda */
+  /* Redes sociales en fila, abajo a la izquierda debajo de la foto:
+     suben al espacio inferior del hero (padding-bottom de 150px) */
   .icons {
+    position: relative;
     top: auto;
-    bottom: 4%;
-    left: 0;
+    left: auto;
     display: flex;
     gap: 22px;
+    width: fit-content;
+    margin: -88px 0 0 36px;
     padding: 0 6%;
     transform: none;
   }
@@ -351,9 +354,13 @@ section {
     font-size: 26px;
   }
 
+  /* Botón de bajar a la derecha, en la misma franja que las redes */
   .scroll-down {
-    bottom: 4%;
-    right: 6%;
+    position: relative; /* se pinta por encima del hero */
+    bottom: auto;
+    right: auto;
+    float: right;
+    margin: -101px 25px 0 0;
   }
 }
 

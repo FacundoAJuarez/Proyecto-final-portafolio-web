@@ -335,6 +335,12 @@ section {
     transform: none; /* en pantallas táctiles el desplazamiento molesta */
   }
 
+  /* El hero es más alto que la pantalla: las redes y el botón de bajar
+     se ubican al pie de la página y no encima del contenido */
+  body {
+    position: relative;
+  }
+
   /* Redes sociales en fila, abajo a la izquierda */
   .icons {
     top: auto;
@@ -406,7 +412,13 @@ section {
   }
 
   .icons {
+    bottom: 74px; /* centrado verticalmente con el botón de bajar */
     gap: 18px;
+  }
+
+  .scroll-down {
+    bottom: 62px;
+    right: 25px;
   }
 
   .icons i,
